@@ -1,0 +1,8 @@
+{
+  "name": "travelclub",
+  "installCommand": "",
+  "buildCommand": "",
+  "assets": {
+    "directory": "./"
+  }
+}

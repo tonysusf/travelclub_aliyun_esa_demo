@@ -23,11 +23,9 @@ Then open http://localhost:8642.
 
 ## Deploy to Aliyun ESA
 
-The site is plain HTML, CSS and JavaScript, so there is nothing to install or build. When you set up the deployment in ESA:
+Connect this GitHub repository to a project named `travelclub` in ESA Functions and Pages, using the `main` branch.
 
-- **Branch:** `main`
-- **Build command:** none
-- **Output folder:** the project root, which contains `index.html`
+The site is plain HTML, CSS and JavaScript, so there is nothing to install or build. `esa.jsonc` tells ESA to skip both steps and serve the files from the project root. Its settings override the ones in the ESA console.
 
 ## Project files
 
@@ -37,5 +35,6 @@ The site is plain HTML, CSS and JavaScript, so there is nothing to install or bu
 | `css/style.css` | Styles, with the theme colors at the top |
 | `js/main.js` | Filters, day tabs, seasons, taxi card and audio |
 | `images/` | Photos and site icons |
+| `esa.jsonc` | Aliyun ESA deployment settings |
 
 Created by Tony Su, 2026.
