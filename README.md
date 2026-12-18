@@ -37,6 +37,5 @@ The site is plain HTML, CSS and JavaScript, so there is nothing to install or bu
 | `css/style.css` | Styles, with the theme colors at the top |
 | `js/main.js` | Filters, day tabs, seasons, taxi card and audio |
 | `images/` | Photos and site icons |
-| `CREDITS.md` | Photo sources and licenses |
 
 Created by Tony Su, 2026.
