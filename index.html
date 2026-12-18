@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hangzhou travel guide | Travel Club</title>
+  <meta name="description" content="Plan a trip to Hangzhou, China: West Lake, Longjing tea hills, temples, food, a three-day plan and practical tips.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="images/favicon.svg?v=3" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png?v=3">
+  <link rel="preload" as="image" href="images/hero.webp" fetchpriority="high">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="logo" href="#top">Travel Club</a>
+    <nav aria-label="Main"><a href="#see">See</a><a href="#plan">Plan</a><a href="#eat">Eat</a><a href="#when">When</a><a href="#know">Know</a></nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <img src="images/hero.webp" alt="Aerial view of West Lake and Hangzhou at sunset" width="1920" height="774" fetchpriority="high">
+      <h1>Hangzhou</h1>
+    </section>
+    <section class="intro" aria-label="Introduction">
+      <p>Cycle a lake at sunrise, drink tea where it grows, and finish under the city lights.</p>
+      <a class="button" href="#plan">Plan three days</a>
+    </section>
+
+    <section class="facts" aria-label="Hangzhou at a glance">
+      <p><strong>About 1 hour</strong>from Shanghai by high-speed train</p>
+      <p><strong>3 World Heritage sites</strong>West Lake, the Grand Canal and Liangzhu</p>
+      <p><strong>2 to 3 days</strong>is enough for a great first visit</p>
+    </section>
+
+    <section class="band" id="see">
+      <div class="head">
+        <h2>Pick your Hangzhou</h2>
+        <div class="filters" role="group" aria-label="Filter places"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="lake" aria-pressed="false">Lake</button><button type="button" data-filter="outdoors" aria-pressed="false">Outdoors</button><button type="button" data-filter="culture" aria-pressed="false">Culture</button><button type="button" data-filter="food" aria-pressed="false">Food</button><button type="button" data-filter="night" aria-pressed="false">Night</button></div>
+      </div>
+      <div class="sights" id="sights">
+        <article class="sight" data-tags="lake outdoors">
+          <img src="images/boats.webp" alt="Small boats on West Lake with the sun setting behind the hills" width="1280" height="853" loading="lazy">
+          <div class="sight-text">
+            <h3>West Lake</h3>
+            <p>Rent a bike, walk the Su Causeway or take a boat out to the islands. The lakeside is free and open all day.</p>
+            <dl><div><dt>Allow</dt><dd>Half a day</dd></div><div><dt>Get there</dt><dd>Longxiangqiao, Line 1</dd></div></dl>
+            <button type="button" class="driver" data-name="West Lake" data-zh="西湖">Show a taxi driver</button>
+          </div>
+        </article>
+        <article class="sight" data-tags="lake culture">
+          <img src="images/leifeng.webp" alt="Leifeng Pagoda silhouetted across West Lake at dusk" width="1280" height="853" loading="lazy">
+          <div class="sight-text">
+            <h3>Leifeng Pagoda</h3>
+            <p>The classic sunset spot. The first tower fell in 1924; today's was rebuilt over its ruins in 2002.</p>
+            <dl><div><dt>Allow</dt><dd>1 to 2 hours</dd></div><div><dt>Get there</dt><dd>Taxi or bus along the south shore</dd></div></dl>
+            <button type="button" class="driver" data-name="Leifeng Pagoda" data-zh="雷峰塔">Show a taxi driver</button>
+          </div>
+        </article>
+        <article class="sight" data-tags="culture outdoors">
+          <img src="images/feilai.webp" alt="Laughing Buddha carved into the rock at Feilai Feng" width="1280" height="853" loading="lazy">
+          <div class="sight-text">
+            <h3>Lingyin and Feilai Feng</h3>
+            <p>Hundreds of Buddhas carved into a limestone hill, beside one of China's best-known temples. Go early.</p>
+            <dl><div><dt>Allow</dt><dd>Half a day</dd></div><div><dt>Get there</dt><dd>Taxi or bus from the lake</dd></div></dl>
+            <button type="button" class="driver" data-name="Lingyin and Feilai Feng" data-zh="灵隐寺 飞来峰">Show a taxi driver</button>
+          </div>
+        </article>
+        <article class="sight" data-tags="outdoors food">
+          <img src="images/tea.webp" alt="Rows of green tea bushes beside a red-roofed pavilion" width="1280" height="853" loading="lazy">
+          <div class="sight-text">
+            <h3>Longjing tea hills</h3>
+            <p>Walk between rows of Dragon Well tea, then sit down for a glass where it's grown.</p>
+            <dl><div><dt>Allow</dt><dd>2 to 4 hours</dd></div><div><dt>Get there</dt><dd>Taxi or bus from the lake</dd></div></dl>
+            <button type="button" class="driver" data-name="Longjing tea hills" data-zh="龙井村">Show a taxi driver</button>
+          </div>
+        </article>
+        <article class="sight" data-tags="culture">
+          <img src="images/canal.webp" alt="Stone arches of Gongchen Bridge over the Grand Canal" width="1280" height="853" loading="lazy">
+          <div class="sight-text">
+            <h3>Grand Canal</h3>
+            <p>Cross the three stone arches of Gongchen Bridge, then explore the old warehouses and cafes nearby.</p>
+            <dl><div><dt>Allow</dt><dd>2 to 3 hours</dd></div><div><dt>Get there</dt><dd>East Gongchen Bridge, Line 5</dd></div></dl>
+            <button type="button" class="driver" data-name="Grand Canal" data-zh="拱宸桥">Show a taxi driver</button>
+          </div>
+        </article>
+        <article class="sight" data-tags="outdoors">
+          <img src="images/xixi.webp" alt="Wooden boats on a tree-lined waterway in Xixi Wetland" width="1280" height="853" loading="lazy">
+          <div class="sight-text">
+            <h3>Xixi Wetland</h3>
+            <p>Ponds, reeds and slow boats on the west side of the city. An easy escape when the lake is packed.</p>
+            <dl><div><dt>Allow</dt><dd>Half a day</dd></div><div><dt>Get there</dt><dd>South Xixi Wetland, Line 3</dd></div></dl>
+            <button type="button" class="driver" data-name="Xixi Wetland" data-zh="西溪湿地">Show a taxi driver</button>
+          </div>
+        </article>
+        <article class="sight" data-tags="food culture">
+          <img src="images/hefang.webp" alt="Traditional wooden shopfronts along Hefang Street" width="1280" height="853" loading="lazy">
+          <div class="sight-text">
+            <h3>Hefang Street</h3>
+            <p>Old shopfronts, snacks, silk and traditional medicine halls. Touristy, but fun after dark.</p>
+            <dl><div><dt>Allow</dt><dd>1 to 2 hours</dd></div><div><dt>Get there</dt><dd>Ding'an Road, Line 1</dd></div></dl>
+            <button type="button" class="driver" data-name="Hefang Street" data-zh="河坊街">Show a taxi driver</button>
+          </div>
+        </article>
+        <article class="sight" data-tags="night">
+          <img src="images/skyline.webp" alt="Golden sphere building and lit towers in Qianjiang New City at night" width="1280" height="853" loading="lazy">
+          <div class="sight-text">
+            <h3>Qianjiang New City</h3>
+            <p>The other Hangzhou: glass towers, a giant golden sphere and a riverfront made for night photos.</p>
+            <dl><div><dt>Allow</dt><dd>An evening</dd></div><div><dt>Get there</dt><dd>Civic Center, Lines 4 and 7</dd></div></dl>
+            <button type="button" class="driver" data-name="Qianjiang New City" data-zh="钱江新城 市民中心">Show a taxi driver</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="band plan" id="plan">
+      <div class="head"><h2>Three days, no rushing</h2><p>Each day works on its own, so take one or take them all.</p></div>
+      <div class="tabs" role="tablist" aria-label="Choose a day"><button type="button" role="tab" id="tab-1" aria-controls="day-1" aria-selected="true">Day 1<span>Lake and tea</span></button><button type="button" role="tab" id="tab-2" aria-controls="day-2" aria-selected="false" tabindex="-1">Day 2<span>Temples and city lights</span></button><button type="button" role="tab" id="tab-3" aria-controls="day-3" aria-selected="false" tabindex="-1">Day 3<span>Wetland and silk</span></button></div>
+        <div class="day" role="tabpanel" id="day-1" aria-labelledby="tab-1"><ol>
+          <li><span>Morning</span><h3>West Lake by bike</h3><p>Start by 8, before the crowds. Follow the shore and stop on the Su Causeway.</p></li>
+          <li><span>Afternoon</span><h3>Longjing tea hills</h3><p>Lunch in the village, then a walk through the tea rows.</p></li>
+          <li><span>Sunset</span><h3>Leifeng Pagoda</h3><p>Climb for the view, or watch its outline from the lakeshore.</p></li>
+          <li><span>Evening</span><h3>Hefang Street</h3><p>Snacks and small shops, a short ride from the lake.</p></li>
+        </ol></div>
+        <div class="day" role="tabpanel" id="day-2" aria-labelledby="tab-2" hidden><ol>
+          <li><span>Morning</span><h3>Lingyin and Feilai Feng</h3><p>Arrive at opening time and see the rock carvings first.</p></li>
+          <li><span>Lunch</span><h3>A vegetarian meal</h3><p>Look for a temple-style vegetarian restaurant near Lingyin.</p></li>
+          <li><span>Afternoon</span><h3>Grand Canal</h3><p>Gongchen Bridge, old warehouses and a coffee by the water.</p></li>
+          <li><span>Evening</span><h3>Qianjiang New City</h3><p>Walk the riverfront once the towers light up.</p></li>
+        </ol></div>
+        <div class="day" role="tabpanel" id="day-3" aria-labelledby="tab-3" hidden><ol>
+          <li><span>Morning</span><h3>Xixi Wetland</h3><p>Take a slow boat, then follow the quieter footpaths.</p></li>
+          <li><span>Lunch</span><h3>Dongpo pork</h3><p>Order it with plain rice and a pot of green tea.</p></li>
+          <li><span>Afternoon</span><h3>China National Silk Museum</h3><p>Hangzhou's silk story, close to the south side of the lake.</p></li>
+          <li><span>Sunset</span><h3>One last lake boat</h3><p>Pick the shore you liked most on day one.</p></li>
+        </ol></div>
+    </section>
+
+    <section class="eat" id="eat">
+      <figure><img src="images/teaglass.webp" alt="Longjing tea leaves floating in a tall glass" width="960" height="1398" loading="lazy"></figure>
+      <div class="eat-text">
+        <h2>Come hungry, leave with tea</h2>
+        <p>Hangzhou cooking is light, fresh and a little sweet, so it's an easy start if you don't eat spicy food.</p>
+        <dl>
+          <div><dt>Dongpo pork</dt><dd>Pork belly slow-cooked in rice wine and soy until it almost melts.</dd></div>
+          <div><dt>Longjing shrimp</dt><dd>River shrimp stir-fried with green tea leaves.</dd></div>
+          <div><dt>West Lake fish in vinegar sauce</dt><dd>The famous one: sweet, sour and not to everyone's taste.</dd></div>
+          <div><dt>Pian er chuan</dt><dd>Noodle soup with pork, bamboo shoots and pickled greens. A great cheap lunch.</dd></div>
+        </dl>
+      </div>
+      <figure><img src="images/pork.webp" alt="Two clay pots of glossy Dongpo pork" width="1280" height="956" loading="lazy"></figure>
+    </section>
+
+    <section class="band" id="when">
+      <div class="head">
+        <h2>When should you go?</h2>
+        <div class="filters" role="group" aria-label="Choose a season"><button type="button" data-season="spring" aria-pressed="true">Spring</button><button type="button" data-season="summer" aria-pressed="false">Summer</button><button type="button" data-season="autumn" aria-pressed="false">Autumn</button><button type="button" data-season="winter" aria-pressed="false">Winter</button></div>
+      </div>
+      <div class="season" aria-live="polite">
+        <p class="temp"><strong id="s-temp">14 to 26°C</strong><span id="s-months">March to May, approximate daytime highs</span></p>
+        <div><h3 id="s-title">Peach blossom and new tea</h3><p id="s-text">The prettiest time on the lake, and the spring tea harvest. Showers are common.</p></div>
+        <div><h3>Pack</h3><p id="s-pack">A light jacket, an umbrella and comfortable shoes.</p></div>
+      </div>
+      <p class="note">Avoid the Labour Day (early May) and National Day (early October) holidays if you can. The lake gets extremely busy.</p>
+    </section>
+
+    <section class="band know" id="know">
+      <h2>Good to know</h2>
+      <div class="tips">
+        <div><h3>Arriving</h3><p>Many trains from Shanghai stop at Hangzhou East, which is on the metro. Xiaoshan Airport (HGH) has metro links too. Bring your passport: you need it for train tickets.</p></div>
+        <div><h3>Paying</h3><p>Set up Alipay or WeChat Pay with your bank card before you fly. QR codes are used almost everywhere. Keep a little cash as backup.</p></div>
+        <div><h3>Getting around</h3><p>Use the metro for distance and a shared bike for the lake. You can order a taxi inside Alipay.</p></div>
+        <div><h3>Staying online</h3><p>Many foreign apps and maps don't work on local networks. Arrange a roaming eSIM and download offline maps first.</p></div>
+      </div>
+      <h3 class="phrase-title">Six phrases that help</h3>
+      <p>Tap one to hear it, if your device has a Chinese voice.</p>
+      <ul class="phrases">
+        <li><button type="button" class="say" data-zh="你好"><strong>Hello</strong><span lang="zh-Latn">Nǐ hǎo</span><span class="zh" lang="zh-CN">你好</span></button></li>
+        <li><button type="button" class="say" data-zh="谢谢"><strong>Thank you</strong><span lang="zh-Latn">Xièxie</span><span class="zh" lang="zh-CN">谢谢</span></button></li>
+        <li><button type="button" class="say" data-zh="多少钱？"><strong>How much is it?</strong><span lang="zh-Latn">Duōshao qián?</span><span class="zh" lang="zh-CN">多少钱？</span></button></li>
+        <li><button type="button" class="say" data-zh="不要辣"><strong>Not spicy, please</strong><span lang="zh-Latn">Bú yào là</span><span class="zh" lang="zh-CN">不要辣</span></button></li>
+        <li><button type="button" class="say" data-zh="地铁站在哪里？"><strong>Where is the metro?</strong><span lang="zh-Latn">Dìtiě zhàn zài nǎlǐ?</span><span class="zh" lang="zh-CN">地铁站在哪里？</span></button></li>
+        <li><button type="button" class="say" data-zh="请来一杯龙井茶"><strong>A glass of Longjing tea, please</strong><span lang="zh-Latn">Qǐng lái yì bēi Lóngjǐng chá</span><span class="zh" lang="zh-CN">请来一杯龙井茶</span></button></li>
+      </ul>
+      <p class="note">Opening hours, tickets and visa rules change. Check official sources before you travel.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p class="logo">Travel Club</p>
+    <p>First stop: Hangzhou. A demo site for Alibaba Cloud ESA.</p>
+    <p>Created by Tony Su 2026</p>
+  </footer>
+
+  <dialog id="taxi" aria-labelledby="taxi-name">
+    <p id="taxi-name"></p>
+    <p class="taxi-ask" lang="zh-CN">请带我去</p>
+    <p id="taxi-zh" lang="zh-CN"></p>
+    <p class="taxi-en">“Please take me to” this place</p>
+    <form method="dialog"><button class="button">Close</button></form>
+  </dialog>
+</body>
+</html>
